@@ -26,7 +26,7 @@ the only way I actually trust what I know.
 
 ### Tech I work with
 
-`TypeScript` · `Node.js` · `Python`
+`TypeScript` · `Node.js` · `Python` · `Rust`
 
 ### Say hi 👋
 
