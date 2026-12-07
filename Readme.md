@@ -15,7 +15,7 @@ the only way I actually trust what I know.
 
 - 🛠️ Maintainer @ **[Plane](https://github.com/makeplane/plane)**
 - 🌍 Google Summer of Code '23 @ Rocket.Chat · previously DevRel @ Merico
-- 🎤 Singing for the last 10 years, in love with country music
+- 🎤 Singing for the last 10 years, in love with country music and Lewis Capaldi
 - ☀️ I use light mode, neovim and tmux, mic drop......
 
 ## Let me flex my setup
